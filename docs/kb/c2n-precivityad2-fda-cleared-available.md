@@ -9,3 +9,4 @@
 - 只用於有症狀者，結果是機率不是確診。
 
 - 週報：[2026-W48](../weeks/2026-W48.html#intl-precivityad2)
+- 後續：[2026-W53](../weeks/2026-W53.html#j-jamaneurol-precivityad2)：JAMA Neurology 3,345 人多國驗證（含台灣高雄 58 人）

@@ -11,3 +11,4 @@
 ARIA（amyloid-related imaging abnormalities，類澱粉相關影像異常）是抗類澱粉抗體最主要的副作用：ARIA-E 是腦水腫或腦溝滲出，ARIA-H 是微出血或表面鐵沉積。APOE ε4 是最強的阿茲海默遺傳風險基因，帶兩份者 ARIA 風險最高，所以用藥前應做基因檢測與諮詢。本篇新意是「血壓、電解質」這些可調整因素——但屬資料驅動切點，需外部驗證，不能直接當成用藥門檻。和 W49 收錄的多國真實世界研究相比，本篇 ARIA 較高，因為 3T 標準化掃描較敏感。台灣 lecanemab（樂意保，衛采／百健，每兩週靜脈輸注）為自費。
 
 - 週報：[2026-W50](../weeks/2026-W50.html#j-brain-aria-lecanemab)
+- 後續：[2026-W53 主軸一](../weeks/2026-W53.html#theme-anti-amyloid-real-world)（Medscape 2026-12-28 再度報導；台灣同週公布抗類澱粉藥不良反應通報）
